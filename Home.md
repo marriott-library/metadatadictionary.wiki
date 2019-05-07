@@ -10,6 +10,8 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 * [Contributor](https://github.com/marriott-library/metadatadictionary/wiki/Contributor)
 * [Date](https://github.com/marriott-library/metadatadictionary/wiki/Date)
 * [Format](https://github.com/marriott-library/metadatadictionary/wiki/Format)
+* [Genre](https://github.com/marriott-library/metadatadictionary/wiki/Genre)
+* [Keywords](https://github.com/marriott-library/metadatadictionary/wiki/Keywords)
 * [IsPartOf](https://github.com/marriott-library/metadatadictionary/wiki/IsPartOf)
 * [Relation](https://github.com/marriott-library/metadatadictionary/wiki/Relation)
 * [Rights](https://github.com/marriott-library/metadatadictionary/wiki/Rights)
@@ -20,9 +22,9 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 
 ## Local Marriott Library Fields
 
+Note, many of our digital collections have local fields defined, depending on the needs of the individual collection, but these are fields that are often common across multiple collections in the digital library.
+
 * [Collection Name and Number](https://github.com/marriott-library/metadatadictionary/wiki/Collection-Name-and-Number)
 * [File Name](https://github.com/marriott-library/metadatadictionary/wiki/File-Name)
-* [Genre](https://github.com/marriott-library/metadatadictionary/wiki/Genre)
-* [Keywords](https://github.com/marriott-library/metadatadictionary/wiki/Keywords)
 * [Rights Holder](https://github.com/marriott-library/metadatadictionary/wiki/Rights-Holder)
 * [Access Rights or Rights Management](https://github.com/marriott-library/metadatadictionary/wiki/Access-Rights-or-Rights-Management)
