@@ -24,9 +24,9 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 
 ## Local Marriott Library Fields
 
-* Collection Name and Number
-* File Name
-* Genre
-* Keywords
+* [Collection Name and Number](https://github.com/marriott-library/metadatadictionary/wiki/Collection-Name-and-Number)
+* [File Name](https://github.com/marriott-library/metadatadictionary/wiki/File-Name)
+* [Genre](https://github.com/marriott-library/metadatadictionary/wiki/Genre)
+* [Keywords](https://github.com/marriott-library/metadatadictionary/wiki/Keywords)
 * Rights Holder
 * Access Rights or Rights Management
