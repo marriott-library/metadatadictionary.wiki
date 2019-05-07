@@ -8,10 +8,10 @@ This document has been developed by Digital Iniatiatives and Metadata team at th
 
 These fields are articulated in the MWDL Application Profile, however the notes and examples reflect descriptive metadata practices at the Marriott Library.
 
-* Title
-* Description
-* Creator
-* Contributor
+* [Title](https://github.com/marriott-library/metadatadictionary/wiki/Title)
+* [Description](https://github.com/marriott-library/metadatadictionary/wiki/Description)
+* [Creator](https://github.com/marriott-library/metadatadictionary/wiki/Creator)
+* [Contributor](https://github.com/marriott-library/metadatadictionary/wiki/Contributor)
 * Date
 * Format
 * IsPartOf
