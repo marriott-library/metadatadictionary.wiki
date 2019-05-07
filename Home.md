@@ -3,3 +3,5 @@
 As a partner of the Mountain West Digital Library, our local practices strive to be in conformance with the MWDL Application Profile. Specific examples and instructions are local to our institution. This metadata dictionary is currently a work in progress, and has not been finalized.
 
 This document has been developed by Digital Iniatiatives and Metadata team at the University of Utah: Anna Neatrour, Ken Rockwell, Rachel Wittmann, Teresa Hebron, and Nasrin Shekarforoosh
+
+[Metadata Fields](https://github.com/marriott-library/metadatadictionary/wiki/Metadata-Fields)
