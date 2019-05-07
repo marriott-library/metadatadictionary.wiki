@@ -22,7 +22,7 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 
 ## Local Marriott Library Fields
 
-Note, many of our digital collections have local fields defined, depending on the needs of the individual collection, but these are fields that are often common across multiple collections in the digital library.
+Note, many of our digital collections have local fields defined, depending on the needs of the individual collection. These are fields that are often found in multiple collections in the digital library.
 
 * [Collection Name and Number](https://github.com/marriott-library/metadatadictionary/wiki/Collection-Name-and-Number)
 * [File Name](https://github.com/marriott-library/metadatadictionary/wiki/File-Name)
