@@ -4,4 +4,29 @@ As a partner of the Mountain West Digital Library, our local practices strive to
 
 This document has been developed by Digital Iniatiatives and Metadata team at the University of Utah: Anna Neatrour, Ken Rockwell, Rachel Wittmann, Teresa Hebron, and Nasrin Shekarforoosh
 
-[Metadata Fields](https://github.com/marriott-library/metadatadictionary/wiki/Metadata-Fields)
+## MWDL Fields
+
+These fields are articulated in the MWDL Application Profile, however the notes and examples reflect descriptive metadata practices at the Marriott Library.
+
+* Title
+* Description
+* Creator
+* Contributor
+* Date
+* Format
+* IsPartOf
+* Relation
+* Rights
+* Spatial
+* Source
+* Type
+
+
+## Local Marriott Library Fields
+
+* Collection Name and Number
+* File Name
+* Genre
+* Keywords
+* Rights Holder
+* Access Rights or Rights Management
