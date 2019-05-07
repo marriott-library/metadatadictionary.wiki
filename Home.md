@@ -28,5 +28,5 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 * [File Name](https://github.com/marriott-library/metadatadictionary/wiki/File-Name)
 * [Genre](https://github.com/marriott-library/metadatadictionary/wiki/Genre)
 * [Keywords](https://github.com/marriott-library/metadatadictionary/wiki/Keywords)
-* Rights Holder
-* Access Rights or Rights Management
+* [Rights Holder](https://github.com/marriott-library/metadatadictionary/wiki/Rights-Holder)
+* [Access Rights or Rights Management](https://github.com/marriott-library/metadatadictionary/wiki/Access-Rights-or-Rights-Management)
