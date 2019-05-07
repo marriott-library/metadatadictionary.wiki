@@ -12,11 +12,11 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 * [Description](https://github.com/marriott-library/metadatadictionary/wiki/Description)
 * [Creator](https://github.com/marriott-library/metadatadictionary/wiki/Creator)
 * [Contributor](https://github.com/marriott-library/metadatadictionary/wiki/Contributor)
-* Date
-* Format
-* IsPartOf
-* Relation
-* Rights
+* [Date](https://github.com/marriott-library/metadatadictionary/wiki/Date)
+* [Format](https://github.com/marriott-library/metadatadictionary/wiki/Format)
+* [IsPartOf](https://github.com/marriott-library/metadatadictionary/wiki/IsPartOf)
+* [Relation](https://github.com/marriott-library/metadatadictionary/wiki/Relation)
+* [Rights](https://github.com/marriott-library/metadatadictionary/wiki/Rights)
 * Spatial
 * Source
 * Type
