@@ -17,9 +17,9 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 * [IsPartOf](https://github.com/marriott-library/metadatadictionary/wiki/IsPartOf)
 * [Relation](https://github.com/marriott-library/metadatadictionary/wiki/Relation)
 * [Rights](https://github.com/marriott-library/metadatadictionary/wiki/Rights)
-* Spatial
-* Source
-* Type
+* [Spatial](https://github.com/marriott-library/metadatadictionary/wiki/Spatial-Coverage)
+* [Source](https://github.com/marriott-library/metadatadictionary/wiki/Source)
+* [Type](https://github.com/marriott-library/metadatadictionary/wiki/Type)
 
 
 ## Local Marriott Library Fields
