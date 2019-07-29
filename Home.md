@@ -17,6 +17,7 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 * [Rights](https://github.com/marriott-library/metadatadictionary/wiki/Rights)
 * [Spatial](https://github.com/marriott-library/metadatadictionary/wiki/Spatial-Coverage)
 * [Source](https://github.com/marriott-library/metadatadictionary/wiki/Source)
+* [Subject](https://github.com/marriott-library/metadatadictionary/wiki/Subject)
 * [Type](https://github.com/marriott-library/metadatadictionary/wiki/Type)
 
 
