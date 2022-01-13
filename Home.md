@@ -11,7 +11,6 @@ These fields are articulated in the MWDL Application Profile, however the notes 
 * [Date](https://github.com/marriott-library/metadatadictionary/wiki/Date)
 * [Format](https://github.com/marriott-library/metadatadictionary/wiki/Format)
 * [Genre](https://github.com/marriott-library/metadatadictionary/wiki/Genre)
-* [Keywords](https://github.com/marriott-library/metadatadictionary/wiki/Keywords)
 * [IsPartOf](https://github.com/marriott-library/metadatadictionary/wiki/IsPartOf)
 * [Relation](https://github.com/marriott-library/metadatadictionary/wiki/Relation)
 * [Rights](https://github.com/marriott-library/metadatadictionary/wiki/Rights)
@@ -27,5 +26,6 @@ Note, many of our digital collections have local fields defined, depending on th
 
 * [Collection Name and Number](https://github.com/marriott-library/metadatadictionary/wiki/Collection-Name-and-Number)
 * [File Name](https://github.com/marriott-library/metadatadictionary/wiki/File-Name)
+* [Keywords](https://github.com/marriott-library/metadatadictionary/wiki/Keywords)
 * [Rights Holder](https://github.com/marriott-library/metadatadictionary/wiki/Rights-Holder)
 * [Access Rights or Rights Management](https://github.com/marriott-library/metadatadictionary/wiki/Access-Rights-or-Rights-Management)
